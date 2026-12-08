@@ -1,0 +1,30 @@
+{
+  "name": "rivex-render-release",
+  "version": "1.0.16",
+  "description": "RIVEX TOOL 30-Minute Release, QR Generator & Permission Control Server",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node -c server.js && echo 'server.js syntax OK'",
+    "health": "node -e \"console.log('RIVEX Server Package Healthy')\""
+  },
+  "keywords": [
+    "rivex",
+    "release-control",
+    "qr-access",
+    "express",
+    "render"
+  ],
+  "author": "RIVEX",
+  "license": "PRIVATE",
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "qrcode": "^1.5.4"
+  }
+}
